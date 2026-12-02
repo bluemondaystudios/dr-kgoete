@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.drkgoetemedicalcentre.co.za/sitemap.xml
